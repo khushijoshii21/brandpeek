@@ -1,6 +1,0 @@
-BACKEND USED:
-Mock API service (services/api.js) that simulates real API calls with network delays and error handling. This ensures reliability and consistent testing while allowing easy replacement with a real REST API endpoint.
-
-PROJECT STRUCTURE:
-Organized into screens/ (UI components), services/ (API logic), and components/ (reusable UI). Follows React Native best practices with clear separation of concerns for maintainability and scalability.
-
